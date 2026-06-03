@@ -6,13 +6,13 @@ section_label: "Wiki"
 permalink: /wiki/the-dragon/
 ---
 
-Not a [Presence](/wiki/presence/). A state. What occurs when the primary presences in the system operate in alignment rather than in conflict.
+Not a [Presence](/wiki/presence/). A state. What happens when the main presences in the system work in alignment rather than in conflict.
 
-Temporary. Not produced directly. It arrives when conditions allow it.
+Short-term. Not produced directly. It arrives when conditions allow it.
 
-The term is specific to my own system, used in Chapter 15 as illustration. Not a category to import. Other systems will not contain the Dragon. They will contain whatever emergent state arises when their own presences come into alignment, which will look different.
+The term is specific to my own system, used in Chapter 15 as illustration. Not a category to import. Other systems will not contain the Dragon. They will contain whatever shows up when their own presences come into alignment, which will look different.
 
-The reason to name it in the manuscript is to show that a developed system includes states distinct from any individual presence. States that depend on relationships between presences rather than on the presences themselves. These emergent states are observed, not constructed. They show up when conditions allow them.
+The reason to name it in the manuscript is to show that a developed system includes states separate from any single presence. States that depend on relationships between presences rather than on the presences themselves. These states are watched, not built. They show up when conditions allow them.
 
 ## Related
 
@@ -22,4 +22,4 @@ The reason to name it in the manuscript is to show that a developed system inclu
 
 ## Where in the book
 
-Chapter 15 (Copying Versus Discovering) introduces the Dragon as an example of an emergent system-level state.
+Chapter 15 (Copying Versus Discovering) introduces the Dragon as an example of a system-level state that shows up on its own.

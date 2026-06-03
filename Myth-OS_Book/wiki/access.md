@@ -2,18 +2,18 @@
 
 Indirect interaction with protected internal states. Never direct retrieval.
 
-The mind holds material thinking cannot reach. Between conscious attention and that material sit protective structures whose job is to prevent direct access under conditions that would destabilize the rest of the system. They read pressure, not intention. Hostile or curious, both close them.
+The mind holds material thinking cannot reach. Between conscious attention and that material sit protective structures whose job is to block direct access under conditions that would shake the rest of the system loose. They read pressure, not intention. Hostile or curious, both close them.
 
-This is the experience that brings people to the work: knowing why something keeps happening and still not being able to interrupt it. Understanding and access operate on different levels. Insight alone does not produce change.
+This is the experience that brings people to the work: knowing why something keeps happening and still not being able to stop it. Understanding and access work on different levels. Insight alone does not produce change.
 
-Access is built, not forced. It develops through repeated stable contact with material the defenses normally guard. Each clean interaction registers as evidence that approach does not require defense. The defended range narrows. The accessible range widens. Nothing is overcome. The conditions change.
+Access is built, not forced. It develops through repeated stable contact with material the defenses usually guard. Each clean interaction registers as evidence that approach does not need defense. The defended range narrows. The reachable range widens. Nothing is overcome. The conditions change.
 
 ## Related
 
 - [[defenses]] — what blocks direct access
-- [[resonance]] — the entry mechanism that bypasses defense
-- [[approach]] — how contact is made without triggering closure
-- [[familiarity]] — what accumulated stable contact builds
+- [[resonance]] — the entry mechanism that gets past defense
+- [[approach]] — how contact is made without setting off closing
+- [[familiarity]] — what built-up stable contact creates
 
 ## Where in the book
 

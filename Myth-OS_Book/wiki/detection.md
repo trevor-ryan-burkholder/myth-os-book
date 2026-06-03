@@ -1,14 +1,14 @@
 # Detection
 
-Perceiving what is already present in [[the-space]] without [[construction|constructing]] or adding to it.
+Noticing what is already present in [[the-space]] without [[construction|building]] or adding to it.
 
-Detection is receiving, not generating. The distinction is felt. Detected material arrives on its own, often vague and stubborn. Constructed material arrives with a quality of having been produced. If what appears feels invented, reduce effort and wait.
+Detection is receiving, not producing. The difference is felt. Detected material arrives on its own, often vague and stubborn. Built material arrives with a quality of having been made. If what shows up feels invented, lower effort and wait.
 
-Attention is a channel for perception, not a tool for production. Constructed experience has a quality of deliberateness, a sense that you are producing what appears. Perceived experience arrives on its own, often partially, with a quality closer to noticing than making.
+Attention is a channel for noticing, not a tool for producing. Built experience has a quality of effort, a sense that you are producing what shows up. Noticed experience arrives on its own, often in part, with a quality closer to noticing than making.
 
-What detection looks for is basic: properties of [[the-space]]. Open or enclosed. Light, darkness, or something between. A tone or quality that feels distinct. Anything that feels present, even vaguely. Alongside whatever appears visually, the body registers the same territory through the [[somatic-channel]]. Two channels reading the same thing through different routes.
+What detection looks for is basic: properties of [[the-space]]. Open or closed. Light, darkness, or something between. A tone or quality that feels distinct. Anything that feels present, even vaguely. Alongside whatever shows up visually, the body registers the same territory through the [[somatic-channel]]. Two channels reading the same thing through different routes.
 
-The most common failure is [[construction]]: forcing imagery, building a scene, filling in details that are not arriving on their own. The correction is the same as for every form of [[failure-modes|misuse]]. Reduce effort and observe what remains without trying to improve it.
+The most common failure is [[construction]]: forcing imagery, building a scene, filling in details that are not showing up on their own. The fix is the same as for every form of [[failure-modes|misuse]]. Lower effort and watch what remains without trying to improve it.
 
 ## Related
 

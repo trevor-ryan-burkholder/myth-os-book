@@ -1,20 +1,20 @@
 # The space
 
-The internal environment. The topology within which [[presence|presences]] exist, [[signal|signals]] originate, and the practice operates.
+The internal environment. The landscape within which [[presence|presences]] exist, [[signal|signals]] start, and the practice works.
 
-The space is detected, not built. It has [[zone|zones]], boundaries, and [[distance]] properties that show up under observation and adjust under attention. Structure in the space enables interaction. It provides containment, separation, and regulation of proximity to what is present.
+The space is detected, not built. It has [[zone|zones]], boundaries, and [[distance]] properties that show up under watching and adjust under attention. Structure in the space lets interaction happen. It provides holding, separation, and control of closeness to what is present.
 
-In the reference documents, this is called the Inner Topology. The manuscript uses "the space" throughout. Same component.
+In the reference documents, this is called the Inner Topology. The manuscript uses "the space" throughout. Same piece.
 
-Structure is not detail. You do not need a fully rendered environment. You need enough organization to tell where you are relative to what is present, and to adjust that relationship when needed. Three things produce that:
+Structure is not detail. You do not need a fully drawn environment. You need enough order to tell where you are relative to what is present, and to adjust that relationship when needed. Three things produce that:
 
-- **Zones.** Areas that feel qualitatively different from each other. Stable, unstable, charged, neutral, empty.
-- **Boundaries.** Recognized separations between zones. Once you notice two areas feel different, a boundary already exists.
-- **Distance.** The primary control lever. Closer raises intensity. Farther reduces it.
+- **Zones.** Areas that feel different from each other in quality. Stable, unsteady, charged, neutral, empty.
+- **Boundaries.** Known separations between zones. Once you notice two areas feel different, a boundary already exists.
+- **Distance.** The main control lever. Closer raises intensity. Farther lowers it.
 
-The most common failure on first contact with the space is [[construction]]: forcing imagery, building a scene, filling in details that are not arriving on their own. The correction is to reduce effort and observe what remains.
+The most common failure on first contact with the space is [[construction]]: forcing imagery, building a scene, filling in details that are not showing up on their own. The fix is to lower effort and watch what remains.
 
-In [[working-with-a-fragmented-system|fragmented systems]], the space looks different depending on which part is in it. Some parts access it as structured environment with familiar zones and recognizable presences. Others encounter it as darker, chaotic, less navigable. Others have no access at all. Normal for a dissociative system.
+In [[working-with-a-fragmented-system|fragmented systems]], the space looks different depending on which part is in it. Some parts reach it as a structured environment with familiar zones and recognizable presences. Others meet it as darker, chaotic, harder to move in. Others have no access at all. Normal for a dissociative system.
 
 ## Related
 
