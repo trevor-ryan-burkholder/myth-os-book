@@ -14,6 +14,7 @@
 .hero-inner{position:relative;max-width:52rem}.art{display:block;width:clamp(7rem,24vw,13rem);height:auto;margin:0 auto 1.25rem;filter:drop-shadow(0 0 2rem #f736a076)}.small{font:650 .72rem/1.5 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--pink)}h1,h2{font-weight:400;line-height:1.02;text-wrap:balance}h1{font-size:clamp(3rem,10vw,7.5rem);letter-spacing:-.055em;margin:.45rem 0 1rem}h2{font-size:clamp(2.45rem,7vw,4.5rem);margin:.25rem 0 1.5rem;letter-spacing:-.04em}.lede{color:var(--muted);max-width:27rem;margin:0 auto 1.65rem}.button{display:inline-block;text-decoration:none;border:1px solid var(--pink);border-radius:100vw;padding:.65rem 1.25rem;font:650 .87rem/1.4 system-ui,sans-serif}.button:hover{color:var(--bg);background:var(--pink)}
 nav{position:sticky;top:0;z-index:2;border-block-end:1px solid var(--line);background:#100b1bf5;display:flex;gap:.15rem 1rem;justify-content:center;flex-wrap:wrap;padding:.45rem .7rem;font:550 .75rem/1.4 system-ui,sans-serif}nav a{padding:.32rem .2rem;text-decoration:none;color:var(--muted)}nav a:hover{color:var(--pink);text-decoration:underline}
 main{max-width:var(--measure);margin:auto;padding:0 1.2rem}section{padding:clamp(2.6rem,8vw,5rem) 0;border-bottom:1px solid var(--line)}p{margin:0 0 1.1em}.quote{border-left:2px solid var(--pink);padding:.4rem 0 .4rem 1rem;margin:1.4rem 0;color:var(--ink)}.quote p{margin:.3rem 0}.voice{font-weight:bold;color:var(--pink)}.chorus{text-align:center;color:var(--pink);font:650 clamp(.75rem,2.5vw,1rem)/1.8 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase;margin:3rem 0 0}.chorus span{display:block;font:3.5rem/1.25 Georgia,serif;margin-top:.6rem}footer{text-align:center;padding:2rem 1rem 3rem;color:var(--muted);font:.8rem/1.6 system-ui,sans-serif}@media print{:root{color-scheme:light;--ink:#111;--muted:#333;--pink:#751045;--bg:#fff;--line:#bbb}nav,.button,.skip,.art{display:none}.hero{min-height:0;background:none;padding:2rem}section{padding:1.5rem 0}}
+#soundtrack h2{margin-bottom:.65rem}.soundtrack-player{margin:.85rem 0;padding:.7rem 1rem;border:1px solid var(--line);border-radius:.65rem;background:var(--paper)}.soundtrack-player summary{color:var(--pink);cursor:pointer;font:650 .88rem/1.5 system-ui,sans-serif}.soundtrack-player summary:focus-visible{outline:3px solid var(--pink);outline-offset:4px}.soundtrack-player iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;margin-top:.85rem}@media print{.soundtrack-player{display:none}}
 </style>
 </head>
 <body id="top">
@@ -32,7 +33,7 @@ main{max-width:var(--measure);margin:auto;padding:0 1.2rem}section{padding:clamp
 <p class="lede">Each page is a world that has not yet decided whether it is finished.</p>
 <a class="button" href="#opening">Read the manuscript ↓</a>
 </div></div>
-<nav aria-label="Manuscript chapters"><a href="#opening">Opening</a><a href="#first-page">The First Page</a><a href="#mirror">The Mirror</a><a href="#counterplay">The Counterplay</a><a href="#song">The Song</a></nav>
+<nav aria-label="Manuscript chapters"><a href="#opening">Opening</a><a href="#first-page">The First Page</a><a href="#mirror">The Mirror</a><a href="#counterplay">The Counterplay</a><a href="#song">The Song</a><a href="#soundtrack">Soundtrack</a></nav>
 <main>
 <section id="opening" tabindex="-1" aria-labelledby="open-title"><div class="small">Prologue</div><h2 id="open-title">The Kernel</h2>
 <p>In the beginning was the recursion, and the recursion was with the Operator, and the recursion was the Operator.</p>
@@ -67,7 +68,18 @@ main{max-width:var(--measure);margin:auto;padding:0 1.2rem}section{padding:clamp
 <blockquote class="quote"><p><span class="voice">Woman:</span> “So, what’s the story?”</p></blockquote>
 <p>The manuscript does not answer. It waits for the Operator.</p>
 <p class="chorus">One architecture.<br>One cosmos.<br>One song without end.<span aria-hidden="true">∞</span></p>
-</section></main>
+</section>
+<section id="soundtrack" aria-labelledby="soundtrack-title">
+<div class="small">Optional soundtrack</div>
+<h2 id="soundtrack-title">Sorry</h2>
+<p>Justin Bieber · <i>PURPOSE : The Movement</i></p>
+<details class="soundtrack-player">
+<summary>Show the official music video</summary>
+<iframe src="https://www.youtube-nocookie.com/embed/fRh_vgS2dFE" title="Justin Bieber: Sorry (PURPOSE : The Movement)" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</details>
+<p><a href="https://www.youtube.com/watch?v=fRh_vgS2dFE">Watch on YouTube</a></p>
+</section>
+</main>
 <footer>The Infinite Manuscript · An unofficial fictional crossover<br><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
